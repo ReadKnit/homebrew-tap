@@ -3,11 +3,13 @@
 Install the [ReadKnit CLI](https://github.com/ReadKnit/rknit) on macOS or Linux with [Homebrew](https://brew.sh).
 
 ```sh
+brew tap readknit/tap
+brew trust --formula readknit/tap/rknit
 brew install readknit/tap/rknit
 rknit --version
 ```
 
-Homebrew adds this tap automatically and builds the CLI from source. The first install can take several minutes.
+The trust command applies only to this formula. Skip it on older Homebrew versions without `brew trust`. Homebrew builds the CLI from source. The first install can take several minutes.
 
 To update an existing installation, run `brew update && brew upgrade rknit`.
 
